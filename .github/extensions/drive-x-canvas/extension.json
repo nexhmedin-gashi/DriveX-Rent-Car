@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "initialization": "module",
+  "canvases": [
+    {
+      "id": "drive-x-canvas",
+      "displayName": "DriveX Dashboard",
+      "description": "View DriveX rental fleet status and refresh dashboard data",
+      "actions": [
+        {
+          "name": "refresh",
+          "description": "Refresh the DriveX dashboard state"
+        }
+      ]
+    }
+  ]
+}
